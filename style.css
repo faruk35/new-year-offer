@@ -1,0 +1,361 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+img{
+    max-width: 100%; /* ছবিটির সর্বোচ্চ প্রস্থ ডিপের ১০০% হবে */
+  height: auto;
+}
+header{
+    background-image:
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("./images/Banner Image.png");
+    height: 100vh;
+    width: 100%;
+    background-size: 115%;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:  white;
+}
+header .header-content h2{
+    font-size: 32px;
+    text-align: center;
+}
+header .header-content h1{
+    font-size: 64px;
+    text-align: center;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto 0px auto;
+    
+}
+/* discount section starts from header */
+
+.discount{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.discount .discount-container{
+    text-align: center;
+    margin-top: 100px;
+}
+.discount .discount-container .off{
+    font-size: 60px;
+    font-weight: bolder;
+    color:  red;
+    margin-bottom: 20px;
+}
+.discount .discount-container .holiday-better {
+    color:  red;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+.discount .discount-container h1{
+    margin-bottom: 20px;
+}
+/* midnight party codes starts from here  */
+
+.midnight-party{
+    background-image:
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("./images/Vectorrr.png");
+    height: 600px;   
+    margin: 100px auto;
+    display: flex;
+    align-items: center;
+}
+.midnight-party .midnight-party-content{
+    padding: 0px 100px;
+    color:  white;
+}
+.midnight-party-content h1{
+    font-size: 64px;
+    margin-bottom: 20px;
+}
+.midnight-party-content p{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.midnight-party-content button{
+    background-color: transparent;
+    border: 1px solid white;
+    color:  white;
+    padding: 10px;
+    font-size: 20px;
+}
+/* join section starts from here  */
+
+.join{
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 100px;
+}
+.join p{
+    margin-bottom: 10px;
+}
+.join button{
+    font-size: 24px;
+    margin-top: 30px;
+    background-color: red;
+    color:  white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+}
+.join p span{
+    color:  red;
+    font-size: bold;
+}
+.coming-soon {
+    height: 500px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: space-between;
+    align-items: center;
+}
+
+.coming-soon div p{
+    color: #00000080;
+}
+.coming-soon div h2 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+.coming-soon div .myImage {
+    width: 108px;
+}
+.coming-soon div h1 {
+    font-size: 40px;
+    color: red;
+    margin-bottom: 19px;
+    font-weight: bold;
+}
+.coming-soon div .best-offer {
+    font-size: 20px;
+    color: red;
+    font-weight: bold;
+}
+.coming-soon img {
+    max-width: 100%;
+    height: auto;
+}
+.coming-soon .coming-soon-middle {
+    padding: 35px;
+    display: flex;
+    justify-content: center;
+    border: 10px solid red;
+    border-radius: 50%;
+}
+.coming-soon .coming-soon-middle img{
+    display: block;
+    width: 100%;
+}
+.coming-soon .coming-soon-right{
+    padding-left: 50px;
+}
+
+/* holiday section starts from here  */
+
+.holiday {
+    text-align: center;
+}
+.holiday h1{
+    font-size: 72px;
+    margin: 10px 0px;
+}
+.holiday p{
+    color: #00000080;
+}
+.holiday h1 span{
+    color:  red;
+    font-weight: bolder;
+}
+
+/* positioning sections starts from here  */
+.positioning {
+    /* height: 330px;  <-- এই ফিক্সড হাইটটি কেটে দিন অথবা বাড়িয়ে দিন */
+    height: 500px;     /* ভেতরের উপাদানগুলোর জায়গা দেওয়ার জন্য হাইট বাড়ানো হলো */
+    position: relative;
+}
+
+.positioning div .gift-box {
+    position: absolute;
+    top: 100px;
+    z-index: 1;
+    width: 33%;
+    top: -134px;
+}
+.positioning div .red-line{
+    position: absolute;
+    top: 50px;
+    width: 100%; /* প্রয়োজন অনুযায়ী */
+}
+.positioning .discountedPrice {
+    position: absolute;
+    top: 80px;
+    right: 148px;
+    text-align: center;
+}
+.positioning .discountedPrice div h1{
+    font-size: 80px;
+    color: white;
+}
+.positioning .discountedPrice div p{
+    color: white;
+}
+.positioning .discountedPrice div{
+    background-color: red;
+    display: block;
+    width: 190px;
+    height: 150px;
+    border-radius: 50%;
+    padding-top: 20px;
+    color: white; /* এখানে আপনার স্পেলিং ভুল ছিল 'columns', সেটি 'color' হবে */
+    transform: rotate(-35deg);
+}
+.portfolio{
+    margin-top: -160px;
+}
+.portfolio h1{
+    padding: 10px 0px;
+    font-size: 34px;
+}
+.portfolio .gallery{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 50px;
+    gap: 30px;
+}
+
+
+.subscribe{
+    height: 400px;
+}
+.subscribe .sub-img {
+    max-width: 30%;
+    height: 30%;
+    display: flex;
+    margin-top: 30px;
+    justify-content: center;
+}
+.subscribe h1{
+    text-align: center;
+    font-size: 40px;
+    margin-top: 20px;
+}
+.subscribe p{
+    color: #00000080;
+    text-align:center;
+    margin-top: 20px;
+}
+.subscribe .input-group{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+input{
+    padding: 10px 10px 10px 10px;
+    border-right: 10px;
+    border-radius: 10px;
+}
+.input-group button{
+    padding: 10px 20px;
+
+}
+
+
+ /* পুরো সেকশন এবং ব্যাকগ্রাউন্ড স্ট্রাইপ ডিজাইন */
+.newsletter-section {
+    width: 100%;
+    height: 200px; /* আপনার প্রয়োজন অনুযায়ী কম-বেশি করতে পারেন */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ফর্ম কন্টেইনার (সাদা রঙের ব্যাকগ্রাউন্ড এবং ক্যাপসুল শেপ) */
+.subscribe-form {
+    display: flex;
+    background-color: rgba(255, 255, 255, 0.85); /* হালকা স্বচ্ছ সাদা */
+    border-radius: 50px; /* দুইপাশ সম্পূর্ণ গোল করার জন্য */
+    padding: 0;
+    width: 100%;
+    max-width: 600px; /* ফর্মের সর্বোচ্চ চওড়া সাইজ */
+    overflow: hidden; /* ভেতরের বাটন যেন বর্ডার কেটে বাইরে না যায় */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* হালকা শ্যাডো */
+}
+
+/* ইনপুট ফিল্ড ডিজাইন */
+.email-input {
+    flex: 1; /* বাটন বাদে বাকি পুরো জায়গা ইনপুট ফিল্ড নিবে */
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 20px 30px;
+    font-size: 16px;
+    color: #666;
+}
+
+/* প্লেসহোল্ডার টেক্সটের রঙ (user@gmail.com) */
+.email-input::placeholder {
+    color: #bfa3a5; 
+}
+
+/* সাবস্ক্রাইব বাটন ডিজাইন */
+.subscribe-btn {
+    background-color: #ff0000; /* উজ্জ্বল লাল রঙ */
+    color: white;
+    border: none;
+    padding: 0 40px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 0 50px 50px 0; /* ডানপাশের কোণা গোল করার জন্য */
+    transition: background 0.3s ease;
+}
+
+/* বাটনের ওপর মাউস নিলে একটু গাঢ় হবে */
+.subscribe-btn:hover {
+    background-color: #cc0000;
+}
+/* footer section starts from here  */
+footer{
+    background-color: black;
+    color:  white;
+    padding: 20px;
+    margin-top: 30px;
+}
+footer .footer-top{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+.footer-middle {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.footer-middle div{
+    width: 40px;
+    height: 40px;
+    padding: 5px;
+    border: 3px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+}
+hr{
+    margin: 30px auto;
+}
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+}
